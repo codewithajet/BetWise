@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetWise - Home</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="app-header">
+        <div class="container">
+            <div class="header-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>BetWise</h1>
+                    <span>Premium Predictions</span>
+                </div>
+            </div>
+
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="history.html" class="nav-link">
+                    <i class="fas fa-clock"></i>
+                    <span>History</span>
+                </a>
+                <a href="wallet.html" class="nav-link">
+                    <i class="fas fa-wallet"></i>
+                    <span>Wallet</span>
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="header-balance" id="headerBalanceContainer" style="display:none;">
+                    <span class="balance-label">Balance</span>
+                    <span class="balance-amount" id="headerBalance">₦0</span>
+                </div>
+                <a href="auth.html" class="btn btn-primary" id="authLink">
+                    <i class="fas fa-user"></i>
+                    <span>Login</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="app-main">
+        <!-- User Dashboard (Hidden until logged in) -->
+        <div class="user-dashboard" id="userDashboard" style="display:none;">
+            <div class="dashboard-card balance-card">
+                <div class="card-icon">
+                    <i class="fas fa-wallet"></i>
+                </div>
+                <div class="card-content">
+                    <span class="card-label">Available Balance</span>
+                    <h2 class="card-value" id="walletBalance">₦0</h2>
+                </div>
+                <button class="card-action">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+
+            <div class="dashboard-card user-card">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="user-info">
+                    <h3 id="userName">User</h3>
+                    <span class="user-badge">Premium</span>
+                </div>
+            </div>
+
+            <div class="dashboard-card stats-card">
+                <div class="stat-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">Won</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-chart-line"></i>
+                    <div>
+                        <span class="stat-value">0%</span>
+                        <span class="stat-label">Win Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Predictions Section -->
+        <section class="predictions-section">
+            <div class="section-header">
+                <div class="section-title">
+                    <h2>Today's Predictions</h2>
+                    <span class="predictions-count">8 available</span>
+                </div>
+                <button class="btn btn-outline btn-sm filter-btn">
+                    <i class="fas fa-filter"></i>
+                    <span>Filter</span>
+                </button>
+            </div>
+
+            <!-- Games Grid -->
+            <div class="games-grid">
+                <!-- Single Game Card -->
+                <div class="game-card">
+                    <div class="game-header">
+                        <span class="game-badge badge-single">Single</span>
+                        <span class="game-odds"></span>
+                    </div>
+                    <div class="game-details">
+                        <h3 class="game-match">Man United vs Chelsea</h3>
+                        <div class="game-info">
+                            <span class="game-time">
+                                <i class="fas fa-clock"></i>
+                                Today, 8:00 PM
+                            </span>
+                            <span class="game-league">
+                                <i class="fas fa-trophy"></i>
+                                Premier League
+                            </span>
+                        </div>
+                    </div>
+                    <div class="game-footer">
+                        <span class="game-price">₦500</span>
+                        <button class="btn btn-primary btn-sm">
+                            <i class="fas fa-unlock"></i>
+                            <span>Unlock</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Safe Pick Card -->
+                <div class="game-card">
+                    <div class="game-header">
+                        <span class="game-badge badge-safe">Safe</span>
+                        <span class="game-odds"></span>
+                    </div>
+                    <div class="game-details">
+                        <h3 class="game-match">Barcelona vs Real Madrid</h3>
+                        <div class="game-info">
+                            <span class="game-time">
+                                <i class="fas fa-clock"></i>
+                                Tomorrow, 6:00 PM
+                            </span>
+                            <span class="game-league">
+                                <i class="fas fa-trophy"></i>
+                                La Liga
+                            </span>
+                        </div>
+                    </div>
+                    <div class="game-footer">
+                        <span class="game-price">₦300</span>
+                        <button class="btn btn-primary btn-sm">
+                            <i class="fas fa-unlock"></i>
+                            <span>Unlock</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Combo Card -->
+                <div class="game-card">
+                    <div class="game-header">
+                        <span class="game-badge badge-combo">Combo</span>
+                        <span class="game-odds"></span>
+                    </div>
+                    <div class="game-details">
+                        <h3 class="game-match">3-Match Accumulator</h3>
+                        <div class="game-info">
+                            <span class="game-time">
+                                <i class="fas fa-clock"></i>
+                                Today, Multiple
+                            </span>
+                            <span class="game-league">
+                                <i class="fas fa-layer-group"></i>
+                                Mixed Leagues
+                            </span>
+                        </div>
+                    </div>
+                    <div class="game-footer">
+                        <span class="game-price">₦800</span>
+                        <button class="btn btn-primary btn-sm">
+                            <i class="fas fa-unlock"></i>
+                            <span>Unlock</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jackpot Card -->
+                <div class="game-card">
+                    <div class="game-header">
+                        <span class="game-badge badge-jackpot">Jackpot</span>
+                        <span class="game-odds"></span>
+                    </div>
+                    <div class="game-details">
+                        <h3 class="game-match">Weekend Mega Combo</h3>
+                        <div class="game-info">
+                            <span class="game-time">
+                                <i class="fas fa-clock"></i>
+                                Sat-Sun, All Day
+                            </span>
+                            <span class="game-league">
+                                <i class="fas fa-gem"></i>
+                                Premium Picks
+                            </span>
+                        </div>
+                    </div>
+                    <div class="game-footer">
+                        <span class="game-price">₦2000</span>
+                        <button class="btn btn-primary btn-sm">
+                            <i class="fas fa-unlock"></i>
+                            <span>Unlock</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Nav -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="mobile-nav-link active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="history.html" class="mobile-nav-link">
+            <i class="fas fa-clock"></i>
+            <span>History</span>
+        </a>
+        <a href="wallet.html" class="mobile-nav-link">
+            <i class="fas fa-wallet"></i>
+            <span>Wallet</span>
+        </a>
+        <a href="auth.html" class="mobile-nav-link">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

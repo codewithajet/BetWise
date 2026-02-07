@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetWise - History</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/history.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="app-header">
+        <div class="container">
+            <div class="header-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>BetWise</h1>
+                    <span>Premium Predictions</span>
+                </div>
+            </div>
+
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="history.html" class="nav-link active">
+                    <i class="fas fa-clock"></i>
+                    <span>History</span>
+                </a>
+                <a href="wallet.html" class="nav-link">
+                    <i class="fas fa-wallet"></i>
+                    <span>Wallet</span>
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="auth.html" class="btn btn-primary">
+                    <i class="fas fa-user"></i>
+                    <span>Login</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="app-main">
+        <div class="page-header">
+            <h1>Prediction History</h1>
+            <button class="btn btn-outline btn-sm filter-toggle">
+                <i class="fas fa-calendar"></i>
+                Filter by Date
+            </button>
+        </div>
+
+        <!-- Stats Overview -->
+        <div class="history-stats">
+            <div class="stat-card won">
+                <div class="stat-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Won</span>
+                    <h3 class="stat-value">18</h3>
+                </div>
+            </div>
+
+            <div class="stat-card lost">
+                <div class="stat-icon">
+                    <i class="fas fa-times-circle"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Lost</span>
+                    <h3 class="stat-value">5</h3>
+                </div>
+            </div>
+
+            <div class="stat-card pending">
+                <div class="stat-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Pending</span>
+                    <h3 class="stat-value">2</h3>
+                </div>
+            </div>
+
+            <div class="stat-card rate">
+                <div class="stat-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Win Rate</span>
+                    <h3 class="stat-value">78%</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- History List -->
+        <section class="history-section">
+            <div class="history-list">
+                <!-- Won Prediction -->
+                <div class="history-card won">
+                    <div class="history-status">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Won</span>
+                    </div>
+                    <div class="history-details">
+                        <h3 class="history-match">Man United vs Chelsea</h3>
+                        <div class="history-info">
+                            <span class="history-date">
+                                <i class="fas fa-calendar"></i>
+                                Feb 6, 2026
+                            </span>
+                            <span class="history-league">
+                                <i class="fas fa-trophy"></i>
+                                Premier League
+                            </span>
+                        </div>
+                        <div class="history-prediction">
+                            <span class="prediction-label">Prediction:</span>
+                            <span class="prediction-value">Over 2.5 Goals</span>
+                        </div>
+                    </div>
+                    <div class="history-odds">
+                        <span class="odds-label">Odds</span>
+                        <span class="odds-value">2.5</span>
+                    </div>
+                </div>
+
+                <!-- Lost Prediction -->
+                <div class="history-card lost">
+                    <div class="history-status">
+                        <i class="fas fa-times-circle"></i>
+                        <span>Lost</span>
+                    </div>
+                    <div class="history-details">
+                        <h3 class="history-match">Arsenal vs Liverpool</h3>
+                        <div class="history-info">
+                            <span class="history-date">
+                                <i class="fas fa-calendar"></i>
+                                Feb 5, 2026
+                            </span>
+                            <span class="history-league">
+                                <i class="fas fa-trophy"></i>
+                                Premier League
+                            </span>
+                        </div>
+                        <div class="history-prediction">
+                            <span class="prediction-label">Prediction:</span>
+                            <span class="prediction-value">Arsenal Win</span>
+                        </div>
+                    </div>
+                    <div class="history-odds">
+                        <span class="odds-label">Odds</span>
+                        <span class="odds-value">1.9</span>
+                    </div>
+                </div>
+
+                <!-- Pending Prediction -->
+                <div class="history-card pending">
+                    <div class="history-status">
+                        <i class="fas fa-clock"></i>
+                        <span>Pending</span>
+                    </div>
+                    <div class="history-details">
+                        <h3 class="history-match">Barcelona vs Real Madrid</h3>
+                        <div class="history-info">
+                            <span class="history-date">
+                                <i class="fas fa-calendar"></i>
+                                Feb 8, 2026
+                            </span>
+                            <span class="history-league">
+                                <i class="fas fa-trophy"></i>
+                                La Liga
+                            </span>
+                        </div>
+                        <div class="history-prediction">
+                            <span class="prediction-label">Prediction:</span>
+                            <span class="prediction-value">Both Teams to Score</span>
+                        </div>
+                    </div>
+                    <div class="history-odds">
+                        <span class="odds-label">Odds</span>
+                        <span class="odds-value">1.8</span>
+                    </div>
+                </div>
+
+                <!-- Won Prediction -->
+                <div class="history-card won">
+                    <div class="history-status">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Won</span>
+                    </div>
+                    <div class="history-details">
+                        <h3 class="history-match">Bayern Munich vs Dortmund</h3>
+                        <div class="history-info">
+                            <span class="history-date">
+                                <i class="fas fa-calendar"></i>
+                                Feb 4, 2026
+                            </span>
+                            <span class="history-league">
+                                <i class="fas fa-trophy"></i>
+                                Bundesliga
+                            </span>
+                        </div>
+                        <div class="history-prediction">
+                            <span class="prediction-label">Prediction:</span>
+                            <span class="prediction-value">Bayern Win & Over 1.5</span>
+                        </div>
+                    </div>
+                    <div class="history-odds">
+                        <span class="odds-label">Odds</span>
+                        <span class="odds-value">3.2</span>
+                    </div>
+                </div>
+
+                <!-- Won Prediction -->
+                <div class="history-card won">
+                    <div class="history-status">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Won</span>
+                    </div>
+                    <div class="history-details">
+                        <h3 class="history-match">PSG vs Lyon</h3>
+                        <div class="history-info">
+                            <span class="history-date">
+                                <i class="fas fa-calendar"></i>
+                                Feb 3, 2026
+                            </span>
+                            <span class="history-league">
+                                <i class="fas fa-trophy"></i>
+                                Ligue 1
+                            </span>
+                        </div>
+                        <div class="history-prediction">
+                            <span class="prediction-label">Prediction:</span>
+                            <span class="prediction-value">PSG Win</span>
+                        </div>
+                    </div>
+                    <div class="history-odds">
+                        <span class="odds-label">Odds</span>
+                        <span class="odds-value">1.5</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Nav -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="mobile-nav-link">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="history.html" class="mobile-nav-link active">
+            <i class="fas fa-clock"></i>
+            <span>History</span>
+        </a>
+        <a href="wallet.html" class="mobile-nav-link">
+            <i class="fas fa-wallet"></i>
+            <span>Wallet</span>
+        </a>
+        <a href="auth.html" class="mobile-nav-link">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+    <script src="../js/history.js"></script>
+</body>
+</html>
